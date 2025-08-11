@@ -1,4 +1,4 @@
-# YOLOv8 Object Detection Flutter App
+# BandhanAgriTech Object Detection Flutter App
 
 A modern Flutter mobile application for real-time object detection using YOLOv8 backend API. Features clean Material 3 UI, authentication, and seamless image analysis.
 
